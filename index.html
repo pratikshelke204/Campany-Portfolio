@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrustLine Solutions - Innovative IT Solutions for Growing Businesses</title>
+    <meta name="description" content="We're a startup helping businesses grow with modern web development, mobile apps, and digital solutions. Let's build something amazing together!">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+                <div class="brand-icon me-2">
+                    <span>T</span>
+                </div>
+                <span class="brand-text">TrustLine Solutions</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <a class="btn btn-primary" href="#contact">Get Started</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-background">
+            <div class="hero-bg-element hero-bg-1"></div>
+            <div class="hero-bg-element hero-bg-2"></div>
+            <div class="hero-bg-element hero-bg-3"></div>
+        </div>
+        
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <div class="hero-badge mb-4">
+                        <i class="bi bi-rocket-takeoff text-warning me-2"></i>
+                        
+                    </div>
+                    
+                    <h1 class="hero-title mb-4">
+                        Let's Build Something <span class="gradient-text">Amazing Together</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle mb-5">
+                        We're a passionate startup helping businesses grow with modern web development, 
+                        mobile apps, and digital solutions. No corporate jargon, just great work!
+                    </p>
+                    
+                    <div class="hero-buttons mb-5">
+                        <a href="#contact" class="btn btn-primary btn-lg me-3">
+                            Start Your Project
+                            <i class="bi bi-arrow-right ms-2"></i>
+                        </a>
+                        <button class="btn btn-outline-primary btn-lg">
+                            <i class="bi bi-play-circle me-2"></i>
+                            Watch Demo
+                        </button>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="row">
+                            <div class="col-6 col-md-3">
+                                <div class="stat-item">
+                                    <div class="stat-number" data-target="25" data-suffix="+">0</div>
+                                    <div class="stat-label">Projects Completed</div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="stat-item">
+                                    <div class="stat-number" data-target="5" data-suffix="+">0</div>
+                                    <div class="stat-label">Team Members</div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="stat-item">
+                                    <div class="stat-number" data-target="100" data-suffix="%">0</div>
+                                    <div class="stat-label">Client Satisfaction</div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="stat-item">
+                                    <div class="stat-number" data-target="24" data-suffix="/7">0</div>
+                                    <div class="stat-label">Passion & Dedication</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-dot"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-5">
+                <div class="col-lg-8">
+                    <h2 class="section-title mb-4">
+                        Our <span class="gradient-text">Services</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        We offer comprehensive IT solutions tailored to your business needs. 
+                        From web development to AI/ML, we've got you covered.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon bg-primary-gradient">
+                            <i class="bi bi-globe"></i>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Custom websites and web applications built with modern technologies and best practices.</p>
+                        <ul class="service-features">
+                            <li><i class="bi bi-lightning text-primary"></i> React/Next.js</li>
+                            <li><i class="bi bi-lightning text-primary"></i> Node.js/Express</li>
+                            <li><i class="bi bi-lightning text-primary"></i> Responsive Design</li>
+                            <li><i class="bi bi-lightning text-primary"></i> SEO Optimization</li>
+                        </ul>
+                        <div class="service-cta">
+                            <span>Learn More</span>
+                            <i class="bi bi-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon bg-purple-gradient">
+                            <i class="bi bi-cloud"></i>
+                        </div>
+                        <h3>Cloud Solutions</h3>
+                        <p>Scalable cloud infrastructure and migration services for modern businesses.</p>
+                        <ul class="service-features">
+                            <li><i class="bi bi-lightning text-primary"></i> AWS/Azure/GCP</li>
+                            <li><i class="bi bi-lightning text-primary"></i> Serverless Architecture</li>
+                            <li><i class="bi bi-lightning text-primary"></i> DevOps & CI/CD</li>
+                            <li><i class="bi bi-lightning text-primary"></i> Cost Optimization</li>
+                        </ul>
+                        <div class="service-cta">
+                            <span>Learn More</span>
+                            <i class="bi bi-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon bg-danger-gradient">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h3>Cybersecurity</h3>
+                        <p>Comprehensive security solutions to protect your digital assets and data.</p>
+                        <ul class="service-features">
+                            <li><i class="bi bi-lightning text-primary"></i> Penetration Testing</li>
+                            <li><i class="bi bi-lightning text-primary"></i> Security Audits</li>
+                            <li><i class="bi bi-lightning text-primary"></i> Compliance</li>
+                            <li><i class="bi bi-lightning text-primary"></i> Incident Response</li>
+                        </ul>
+                        <div class="service-cta">
+                            <span>Learn More</span>
+                            <i class="bi bi-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon bg-success-gradient">
+                            <i class="bi bi-phone"></i>
+                        </div>
+                        <h3>Mobile Apps</h3>
+                        <p>Native and cross-platform mobile applications for iOS and Android.</p>
+                        <ul class="service-features">
+                            <li><i class="bi bi-lightning text-primary"></i> React Native</li>
+                            <li><i class="bi bi-lightning text-primary"></i> Flutter</li>
+                            <li><i class="bi bi-lightning text-primary"></i> Native iOS/Android</li>
+                            <li><i class="bi bi-lightning text-primary"></i> App Store Optimization</li>
+                        </ul>
+                        <div class="service-cta">
+                            <span>Learn More</span>
+                            <i class="bi bi-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon bg-warning-gradient">
+                            <i class="bi bi-cpu"></i>
+                        </div>
+                        <h3>AI/ML Solutions</h3>
+                        <p>Intelligent automation and machine learning solutions for business growth.</p>
+                        <ul class="service-features">
+                            <li><i class="bi bi-lightning text-primary"></i> Predictive Analytics</li>
+                            <li><i class="bi bi-lightning text-primary"></i> Chatbots</li>
+                            <li><i class="bi bi-lightning text-primary"></i> Computer Vision</li>
+                            <li><i class="bi bi-lightning text-primary"></i> Data Science</li>
+                        </ul>
+                        <div class="service-cta">
+                            <span>Learn More</span>
+                            <i class="bi bi-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon bg-info-gradient">
+                            <i class="bi bi-database"></i>
+                        </div>
+                        <h3>Data Analytics</h3>
+                        <p>Transform raw data into actionable insights for better decision making.</p>
+                        <ul class="service-features">
+                            <li><i class="bi bi-lightning text-primary"></i> Big Data Processing</li>
+                            <li><i class="bi bi-lightning text-primary"></i> Business Intelligence</li>
+                            <li><i class="bi bi-lightning text-primary"></i> Data Visualization</li>
+                            <li><i class="bi bi-lightning text-primary"></i> Real-time Analytics</li>
+                        </ul>
+                        <div class="service-cta">
+                            <span>Learn More</span>
+                            <i class="bi bi-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Bottom CTA -->
+            <div class="row justify-content-center mt-5">
+                <div class="col-lg-10">
+                    <div class="cta-card text-center">
+                        <h3>Ready to Transform Your Business?</h3>
+                        <p class="mb-4">Let's discuss how our IT solutions can help you achieve your goals and stay ahead of the competition.</p>
+                        <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center">
+                            <a href="#contact" class="btn btn-primary btn-lg">Schedule a Consultation</a>
+                            <a href="#portfolio" class="btn btn-outline-primary btn-lg">View Our Portfolio</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h2 class="section-title mb-4">
+                        About <span class="gradient-text">TrustLine Solutions</span>
+                    </h2>
+                    <p class="mb-4">
+                        We're a fresh startup founded in 2023, passionate about helping businesses grow through 
+                        innovative technology solutions. We believe great ideas deserve great execution.
+                    </p>
+                    <p class="mb-5">
+                        Our small but mighty team combines creativity with technical expertise to deliver 
+                        solutions that make a real difference for our clients.
+                    </p>
+                    
+                    <div class="mission-vision mb-5">
+                        <div class="card mb-3">
+                            <div class="card-body">
+                                <h5 class="card-title d-flex align-items-center">
+                                    <i class="bi bi-bullseye text-primary me-3"></i>
+                                    Our Mission
+                                </h5>
+                                <p class="card-text">
+                                    To help businesses grow by building amazing digital solutions that actually work. 
+                                    We focus on results, not just fancy tech jargon.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title d-flex align-items-center">
+                                    <i class="bi bi-lightbulb text-success me-3"></i>
+                                    Our Vision
+                                </h5>
+                                <p class="card-text">
+                                    To become the go-to startup for businesses who want innovative, reliable, 
+                                    and affordable technology solutions that actually deliver results.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary btn-lg">Learn More About Us</a>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="row g-4">
+                        <div class="col-12">
+                            <h3 class="mb-4">Our Achievements</h3>
+                            <div class="row g-3">
+                                <div class="col-6">
+                                    <div class="achievement-card text-center">
+                                        <i class="bi bi-award text-warning mb-3"></i>
+                                        <div class="achievement-number">1+</div>
+                                        <div class="achievement-label">Year Experience</div>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="achievement-card text-center">
+                                        <i class="bi bi-people text-primary mb-3"></i>
+                                        <div class="achievement-number">15+</div>
+                                        <div class="achievement-label">Happy Clients</div>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="achievement-card text-center">
+                                        <i class="bi bi-target text-success mb-3"></i>
+                                        <div class="achievement-number">25+</div>
+                                        <div class="achievement-label">Projects Delivered</div>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="achievement-card text-center">
+                                        <i class="bi bi-star text-purple mb-3"></i>
+                                        <div class="achievement-number">5.0/5</div>
+                                        <div class="achievement-label">Client Rating</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-12">
+                            <h3 class="mb-4">Our Values</h3>
+                            <div class="values-list">
+                                <div class="value-item">
+                                    <div class="value-icon">
+                                        <i class="bi bi-lightbulb"></i>
+                                    </div>
+                                    <div class="value-content">
+                                        <h5>Innovation</h5>
+                                        <p>We stay ahead of the curve with cutting-edge technologies and creative solutions.</p>
+                                    </div>
+                                </div>
+                                <div class="value-item">
+                                    <div class="value-icon">
+                                        <i class="bi bi-check-circle"></i>
+                                    </div>
+                                    <div class="value-content">
+                                        <h5>Quality</h5>
+                                        <p>Every project is delivered with the highest standards of excellence and attention to detail.</p>
+                                    </div>
+                                </div>
+                                <div class="value-item">
+                                    <div class="value-icon">
+                                        <i class="bi bi-people"></i>
+                                    </div>
+                                    <div class="value-content">
+                                        <h5>Collaboration</h5>
+                                        <p>We work closely with our clients to ensure their vision becomes reality.</p>
+                                    </div>
+                                </div>
+                                <div class="value-item">
+                                    <div class="value-icon">
+                                        <i class="bi bi-graph-up"></i>
+                                    </div>
+                                    <div class="value-content">
+                                        <h5>Growth</h5>
+                                        <p>We're committed to helping our clients grow and scale their businesses.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Team Section -->
+            <div class="row mt-5 pt-5">
+                <div class="col-12 text-center">
+                    <h3 class="mb-4">Meet Our Team</h3>
+                    <p class="mb-5">We're a small, passionate team that believes in building great things together. 
+                    Every member brings something unique to the table.</p>
+                    
+                                         <div class="row g-4">
+                         <div class="col-md-4">
+                             <div class="team-card">
+                                 <div class="team-avatar">
+                                     <img src="chaitanya.jpg" alt="Alex Chen">
+                                 </div>
+                                 <h5>Chaitanya Pabale</h5>
+                                 <p class="text-primary">Founder & Lead Developer</p>
+                                 <small>Passionate about building things that matter</small>
+                             </div>
+                         </div>
+                         <div class="col-md-4">
+                             <div class="team-card">
+                                 <div class="team-avatar">
+                                     <img src="pratik.jpg" alt="Sarah Kim">
+                                 </div>
+                                 <h5>Pratik Shelke</h5>
+                                 <p class="text-primary">Project Manager</p>
+                                 <small>Making things beautiful and user-friendly</small>
+                             </div>
+                         </div>
+                         <div class="col-md-4">
+                             <div class="team-card">
+                                 <div class="team-avatar">
+                                     <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=300&fit=crop&crop=face" alt="Mike Johnson">
+                                 </div>
+                                 <h5>Nachiket Hangekar</h5>
+                                 <p class="text-primary">CTO</p>
+                                 <small>Helping businesses reach their full potential</small>
+                             </div>
+                         </div>
+                         <div class="col-md-4">
+                             <div class="team-card">
+                                 <div class="team-avatar">
+                                     <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face" alt="David Rodriguez">
+                                 </div>
+                                 <h5>Swadesh Turkane</h5>
+                                 <p class="text-primary">Backend Developer</p>
+                                 <small>Building robust and scalable systems</small>
+                             </div>
+                         </div>
+                         <div class="col-md-4">
+                             <div class="team-card">
+                                 <div class="team-avatar">
+                                     <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=300&h=300&fit=crop&crop=face" alt="Lisa Wang">
+                                 </div>
+                                 <h5>Lisa Wang</h5>
+                                 <p class="text-primary">Project Manager</p>
+                                 <small>Keeping projects on track and clients happy</small>
+                             </div>
+                         </div>
+                         <div class="col-md-4">
+                             <div class="team-card">
+                                 <div class="team-avatar">
+                                     <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&crop=face" alt="James Wilson">
+                                 </div>
+                                 <h5>James Wilson</h5>
+                                 <p class="text-primary">DevOps Engineer</p>
+                                 <small>Making sure everything runs smoothly</small>
+                             </div>
+                         </div>
+                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section-padding">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-5">
+                <div class="col-lg-8">
+                    <h2 class="section-title mb-4">
+                        Our <span class="gradient-text">Portfolio</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        Explore our latest projects and see how we've helped businesses achieve their digital goals.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="E-commerce Platform">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-category">Web Development</div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h4>E-commerce Platform</h4>
+                            <p>A modern e-commerce solution with advanced features and seamless user experience.</p>
+                            <div class="portfolio-tech">
+                                <span class="badge bg-primary">React</span>
+                                <span class="badge bg-secondary">Node.js</span>
+                                <span class="badge bg-success">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="Mobile Banking App">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-category">Mobile Development</div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h4>Mobile Banking App</h4>
+                            <p>Secure and user-friendly mobile banking application with biometric authentication.</p>
+                            <div class="portfolio-tech">
+                                <span class="badge bg-primary">React Native</span>
+                                <span class="badge bg-secondary">Firebase</span>
+                                <span class="badge bg-warning">Security</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=400&fit=crop" alt="AI Analytics Dashboard">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-category">AI/ML</div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h4>AI Analytics Dashboard</h4>
+                            <p>Intelligent analytics platform with machine learning insights and predictive modeling.</p>
+                            <div class="portfolio-tech">
+                                <span class="badge bg-primary">Python</span>
+                                <span class="badge bg-secondary">TensorFlow</span>
+                                <span class="badge bg-info">Data Science</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&h=400&fit=crop" alt="Cloud Migration">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-category">Cloud Solutions</div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h4>Cloud Migration</h4>
+                            <p>Complete cloud migration strategy and implementation for enterprise applications.</p>
+                            <div class="portfolio-tech">
+                                <span class="badge bg-primary">AWS</span>
+                                <span class="badge bg-secondary">Docker</span>
+                                <span class="badge bg-success">Kubernetes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600&h=400&fit=crop" alt="Cybersecurity Audit">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-category">Cybersecurity</div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h4>Cybersecurity Audit</h4>
+                            <p>Comprehensive security assessment and penetration testing for financial services.</p>
+                            <div class="portfolio-tech">
+                                <span class="badge bg-danger">Security</span>
+                                <span class="badge bg-secondary">Compliance</span>
+                                <span class="badge bg-warning">Audit</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="Data Analytics Platform">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-category">Data Analytics</div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h4>Data Analytics Platform</h4>
+                            <p>Real-time data processing and visualization platform for business intelligence.</p>
+                            <div class="portfolio-tech">
+                                <span class="badge bg-primary">Big Data</span>
+                                <span class="badge bg-secondary">Apache Spark</span>
+                                <span class="badge bg-info">Tableau</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#contact" class="btn btn-primary btn-lg">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-light">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-5">
+                <div class="col-lg-8">
+                    <h2 class="section-title mb-4">
+                        Get In <span class="gradient-text">Touch</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        Ready to start your project? Let's discuss how we can help you achieve your goals.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <div class="contact-info">
+                        <h4 class="mb-4">Contact Information</h4>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="bi bi-geo-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h6>Address</h6>
+                                <p>123 Tech Street, San Francisco, CA 94105</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="bi bi-telephone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h6>Phone</h6>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="bi bi-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h6>Email</h6>
+                                <p>hello@techvisionpro.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="bi bi-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h6>Business Hours</h6>
+                                <p>Monday - Friday: 9:00 AM - 6:00 PM PST</p>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links mt-4">
+                            <h6 class="mb-3">Follow Us</h6>
+                            <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="firstName" class="form-label">First Name *</label>
+                                    <input type="text" class="form-control" id="firstName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="lastName" class="form-label">Last Name *</label>
+                                    <input type="text" class="form-control" id="lastName" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="email" class="form-label">Email Address *</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" id="phone">
+                                </div>
+                                <div class="col-12">
+                                    <label for="company" class="form-label">Company</label>
+                                    <input type="text" class="form-control" id="company">
+                                </div>
+                                <div class="col-12">
+                                    <label for="service" class="form-label">Service Interest</label>
+                                    <select class="form-select" id="service">
+                                        <option value="">Select a service</option>
+                                        <option value="web-development">Web Development</option>
+                                        <option value="cloud-solutions">Cloud Solutions</option>
+                                        <option value="cybersecurity">Cybersecurity</option>
+                                        <option value="mobile-apps">Mobile Apps</option>
+                                        <option value="ai-ml">AI/ML Solutions</option>
+                                        <option value="data-analytics">Data Analytics</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="message" class="form-label">Project Details *</label>
+                                    <textarea class="form-control" id="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary btn-lg w-100">
+                                        Send Message
+                                        <i class="bi bi-arrow-right ms-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-light">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand mb-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="brand-icon me-2">
+                                <span>T</span>
+                            </div>
+                            <span class="brand-text">TrustLine Solutions</span>
+                        </div>
+                        <p>We're a startup helping businesses grow with modern web development, mobile apps, and digital solutions. Let's build something amazing together!</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="mb-3">Services</h6>
+                    <ul class="footer-links">
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">Cloud Solutions</a></li>
+                        <li><a href="#services">Cybersecurity</a></li>
+                        <li><a href="#services">Mobile Apps</a></li>
+                        <li><a href="#services">AI/ML Solutions</a></li>
+                    </ul>
+                </div>
+                
+                                 <div class="col-lg-2 col-md-6">
+                     <h6 class="mb-3">Company</h6>
+                     <ul class="footer-links">
+                         <li><a href="#about">About Us</a></li>
+                         <li><a href="#portfolio">Portfolio</a></li>
+                         <li><a href="#contact">Contact</a></li>
+                     </ul>
+                 </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="mb-3">Resources</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Whitepapers</a></li>
+                        <li><a href="#">Webinars</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="mb-3">Connect</h6>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 TrustLine Solutions. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <ul class="footer-legal">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
